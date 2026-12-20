@@ -52,7 +52,7 @@ export default function App() {
       <section className="hero" id="inicio"><div className="hero-inner">
         <div className="hero-copy"><p className="eyebrow hero-eyebrow"><i /> PERFIL JUNIOR · MÁLAGA, ESPAÑA</p>
           <h1>De sistemas y redes a la <em>ciberseguridad.</em></h1>
-          <p className="hero-lede">Técnico de SMR (2025), con prácticas de soporte remoto en Olinet y un proyecto propio de seguridad para laboratorios autorizados. Busco mi primera oportunidad junior para crecer dentro del sector.</p>
+          <p className="hero-lede">Técnico de SMR (2025), con prácticas de soporte en Olinet y experiencia actual en atención al cliente. He dedicado este año a aprender redes y ciberseguridad; busco mi primera oportunidad junior para aportar constancia y crecer con un equipo.</p>
           <div className="hero-actions"><a className="button button-light" href={'mailto:' + email + '?subject=Oportunidad%20en%20ciberseguridad'}>Hablemos de una oportunidad <Arrow /></a><a className="text-link" href="#perfil">Conoce mi perfil <span>↓</span></a></div>
           <div className="hero-proof"><div><b>SMR</b><span>Titulación · 2025</span></div><div><b>IT</b><span>Prácticas de soporte</span></div><div><b>B1</b><span>Inglés</span></div></div>
         </div><HeroArt />
@@ -60,7 +60,7 @@ export default function App() {
 
       <section className="intro-section content-wrap" id="perfil">
         <SectionTitle number="01" eyebrow="PUNTO DE PARTIDA" title={<>Experiencia en soporte.<br /><em>Mi entrada a seguridad.</em></>} />
-        <div className="intro-body reveal"><p className="intro-lead">Aporto una base de sistemas y redes, experiencia inicial atendiendo incidencias y un objetivo claro: empezar mi carrera en ciberseguridad.</p><p>En Olinet di soporte remoto a usuarios y participé en el diagnóstico inicial de problemas de sistemas, aplicaciones y conectividad. Fuera del trabajo sigo estudiando redes, seguridad web, Linux y Windows; además, he creado Nmap-Ops, una aplicación para practicar con límites y evidencias claras.</p><div className="location-line"><span>⌖</span>La Cala del Moral, Málaga<i />Vehículo propio<i />Remoto desde España</div></div>
+        <div className="intro-body reveal"><p className="intro-lead">Me ilusiona la ciberseguridad desde pequeño. Quiero convertir esa vocación en una carrera y ganarme cada paso aprendiendo y aportando en un equipo.</p><p>En Olinet atendí usuarios y participé en el diagnóstico de incidencias; en Carrefour sigo reforzando atención al cliente, responsabilidad y trabajo en equipo. En mi tiempo de aprendizaje he estudiado redes, Linux y Windows, seguridad web, Nmap/Zenmap y Burp Suite, y he creado Nmap-Ops como proyecto propio.</p><div className="location-line"><span>⌖</span>La Cala del Moral, Málaga<i />Vehículo propio<i />Remoto desde España</div></div>
       </section>
 
       <section className="strength-section content-wrap" aria-labelledby="strength-title">
@@ -68,7 +68,7 @@ export default function App() {
         <div className="strength-grid">
           <article className="strength-card reveal"><small>01 / SOPORTE</small><h3>Diagnóstico inicial</h3><p>Prácticas reales revisando incidencias de sistemas, aplicaciones y conectividad con usuarios de clientes.</p></article>
           <article className="strength-card reveal"><small>02 / PERSONAS</small><h3>Trato con usuarios</h3><p>Soporte remoto y atención al cliente: experiencia escuchando, explicando y coordinándome con un equipo.</p></article>
-          <article className="strength-card reveal"><small>03 / INICIATIVA</small><h3>Aprendizaje aplicado</h3><p>Estudio personal de redes y seguridad web convertido en un proyecto propio de Nmap para laboratorios autorizados.</p></article>
+          <article className="strength-card reveal"><small>03 / CONSTANCIA</small><h3>Ganas que se demuestran</h3><p>Mantengo mis responsabilidades laborales y sigo dedicando tiempo a aprender seguridad, practicar y construir proyectos propios.</p></article>
         </div>
       </section>
 
@@ -81,11 +81,11 @@ export default function App() {
       </div></section>
 
       <section className="learning-section content-wrap" id="aprendizaje">
-        <SectionTitle number="03" eyebrow="BASE TÉCNICA" title="Aprender haciendo." copy="Una base en construcción, con práctica personal y curiosidad por entender cómo funcionan los sistemas y cómo protegerlos." />
+        <SectionTitle number="03" eyebrow="BASE TÉCNICA" title="Aprender haciendo." copy="He construido una base inicial con estudio y práctica propia. Me interesa entender los sistemas, reconocer riesgos y aprender a protegerlos con método." />
         <div className="learning-grid">
-          <article className="learning-card reveal"><div className="learning-no">A / 01 <span>↗</span></div><h3>Redes y sistemas</h3><p>Fundamentos de redes, Windows y Linux, y diagnóstico inicial de conectividad.</p><div className="tags"><span>REDES</span><span>WINDOWS</span><span>LINUX</span></div></article>
-          <article className="learning-card reveal"><div className="learning-no">A / 02 <span>⌘</span></div><h3>Seguridad y web</h3><p>Fundamentos de ciberseguridad, HTTP y seguridad web. Familiarización inicial con herramientas de análisis.</p><div className="tags"><span>HTTP</span><span>NMAP / ZENMAP</span><span>BURP · INICIAL</span></div></article>
-          <article className="learning-card learning-accent reveal"><div className="learning-no">A / 03 <span>✳</span></div><h3>Seguridad ofensiva</h3><p>Quiero aprender a probar de forma autorizada, dejando claro el alcance y distinguiendo resultados de hipótesis.</p><div className="project-status"><i /> LABORATORIOS AUTORIZADOS</div></article>
+          <article className="learning-card reveal"><div className="learning-no">A / 01 <span>↗</span></div><h3>Redes y sistemas</h3><p>Bases de redes y conectividad, junto con fundamentos de Linux y Windows. Sigo ampliando cada tema con práctica.</p><div className="tags"><span>REDES</span><span>WINDOWS</span><span>LINUX</span></div></article>
+          <article className="learning-card reveal"><div className="learning-no">A / 02 <span>⌘</span></div><h3>Seguridad y web</h3><p>He usado Nmap/Zenmap, Burp Suite, ngrok y Cloudflare durante mi aprendizaje de redes y seguridad web.</p><div className="tags"><span>HTTP</span><span>BURP SUITE</span><span>NMAP / ZENMAP</span><span>NGROK</span><span>CLOUDFLARE</span></div></article>
+          <article className="learning-card learning-accent reveal"><div className="learning-no">A / 03 <span>✳</span></div><h3>Práctica ofensiva</h3><p>He practicado conceptos iniciales de inyección SQL y phishing dentro de mi aprendizaje. Quiero seguir desarrollándolos con autorización, método y supervisión.</p><div className="tags"><span>SQLI · BÁSICO</span><span>PHISHING · FORMATIVO</span></div></article>
         </div>
         <div className="project-spotlight reveal" aria-labelledby="project-title">
           <div className="project-copy">
@@ -113,12 +113,12 @@ export default function App() {
       </section>
 
       <section className="focus-section"><div className="content-wrap focus-layout">
-        <div className="focus-copy reveal"><p className="eyebrow"><i /> DIRECCIÓN PROFESIONAL</p><h2>Un primer paso.<br /><em>Un camino de crecimiento.</em></h2><p>Mi meta a largo plazo es Red Team. Mi primer paso es una oportunidad junior donde aprender con supervisión, contribuir desde mi base de sistemas y construir experiencia profesional en seguridad.</p></div>
-        <div className="focus-options reveal"><div><b>01</b><p><strong>Ciberseguridad junior / trainee</strong><small>Seguridad web y pentesting con supervisión</small></p><Arrow /></div><div><b>02</b><p><strong>SOC N1 · Blue Team</strong><small>Operaciones y análisis inicial de seguridad</small></p><Arrow /></div><div><b>03</b><p><strong>Soporte IT, sistemas o redes</strong><small>Como puerta de entrada cercana a seguridad</small></p><Arrow /></div></div>
+        <div className="focus-copy reveal"><p className="eyebrow"><i /> VOCACIÓN Y COMPROMISO</p><h2>Quiero empezar.<br /><em>Y crecer con tu equipo.</em></h2><p>La ciberseguridad me ilusiona desde pequeño. Quiero aportar energía y constancia desde un puesto junior, aprender de profesionales y convertir cada tarea en experiencia real.</p><div className="growth-commitment"><small>FORMACIÓN Y CERTIFICACIONES</small><p>Estoy dispuesto a seguir la formación que necesite el puesto y a preparar certificaciones exigentes según el itinerario y el apoyo que ofrezca la empresa.</p></div></div>
+        <div className="focus-options reveal"><div><b>01</b><p><strong>Ciberseguridad junior / trainee</strong><small>Primera oportunidad con formación y supervisión</small></p><Arrow /></div><div><b>02</b><p><strong>SOC N1 · Blue Team</strong><small>Operaciones y análisis inicial de seguridad</small></p><Arrow /></div><div><b>03</b><p><strong>Seguridad web / pentesting trainee</strong><small>Práctica autorizada y aprendizaje guiado</small></p><Arrow /></div></div>
       </div></section>
 
       <section className="contact-section content-wrap" id="contacto"><div className="contact-panel reveal">
-        <div className="contact-copy"><p className="eyebrow"><i /> SIGUIENTE CAPÍTULO</p><h2>¿Buscas a alguien con ganas de empezar?</h2><p>Busco puestos junior de ciberseguridad en Málaga y alrededores (hasta 35 minutos en coche) o en remoto desde España. También valoro puestos de soporte y sistemas con recorrido hacia seguridad.</p><a className="button button-dark" href={'mailto:' + email + '?subject=Oportunidad%20profesional'}>Escríbeme <Arrow /></a></div>
+        <div className="contact-copy"><p className="eyebrow"><i /> SIGUIENTE CAPÍTULO</p><h2>¿Tienes una oportunidad para alguien que va en serio?</h2><p>Busco mi primera oportunidad junior en ciberseguridad: SOC N1, Blue Team o seguridad web/pentesting trainee. En Málaga y alrededores (hasta 35 minutos en coche) o en remoto desde España.</p><a className="button button-dark" href={'mailto:' + email + '?subject=Oportunidad%20en%20ciberseguridad'}>Hablemos <Arrow /></a></div>
         <div className="contact-aside"><small>CONTACTO DIRECTO</small><a href={'mailto:' + email}>{email}<Arrow /></a><small>PERFIL TÉCNICO</small><a href={github} target="_blank" rel="noopener noreferrer">GitHub <Arrow /></a></div>
       </div></section>
     </main>
@@ -126,3 +126,4 @@ export default function App() {
     <footer className="site-footer"><div className="footer-inner"><a className="footer-brand" href="#inicio">JCRR<span>·</span></a><p>José Carlos Ruiz Ruiz<br /><span>La Cala del Moral · Málaga</span></p><small>CONSTRUIDO CON CURIOSIDAD Y GANAS DE APRENDER</small><a className="back-top" href="#inicio" aria-label="Volver arriba">↑</a></div></footer>
   </div>;
 }
+
